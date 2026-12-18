@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T10:57:01.408051-05:00",
+ "genere": "2026-12-18T10:53:28.419578-05:00",
  "villes": {
   "Québec": [
    {
@@ -8,42 +8,42 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.55,-71.65",
     "actuel": {
-     "temp": -9.0,
+     "temp": -4.9,
      "conditions": null,
-     "humidite": 79,
-     "vent": "N 6 km/h",
+     "humidite": 87,
+     "vent": "SE 10 km/h",
      "station": "Mistook"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Possibilité d'averses de neige",
-     "icone": "https://weather.gc.ca/weathericons/08.gif",
-     "code": 8,
-     "max": -7,
+     "conditions": "Faible neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": -4,
      "min": null,
-     "pop": 30,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Alternance de soleil et de nuages. 30 pour cent de probabilité d'averses de neige ce matin. Vents jusqu'à 15 km/h. Maximum moins 7. Refroidissement éolien moins 23 ce matin et moins 12 cet après-midi. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
-     "max": null,
-     "min": -8,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Partiellement nuageux. Devenant nuageux ce soir. Vents jusqu'à 15 km/h. Températures stables près de moins 8. Refroidissement éolien près de moins 14."
+     "texte": "Nuageux. Faible neige intermittente débutant tard cet après-midi. Vents jusqu'à 15 km/h. Maximum moins 4. Refroidissement éolien près de moins 10."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": null,
+     "min": -9,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Neige intermittente. Accumulation de 2 à 4 cm. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien moins 9 ce soir et moins 17 au cours de la nuit."
     },
     "normales": {
      "max": -8,
      "min": -18
     },
     "alertes": [],
-    "lever": "07:33",
+    "lever": "07:34",
     "coucher": "15:52",
     "emis": "05:00"
    },
@@ -53,42 +53,42 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=49.22,-68.15",
     "actuel": {
-     "temp": -6.4,
-     "conditions": "Ensoleillé",
-     "humidite": 60,
-     "vent": "NO 13 km/h",
+     "temp": -3.3,
+     "conditions": "Nuageux",
+     "humidite": 90,
+     "vent": "SO 4 km/h",
      "station": "Aéroport de Baie-Comeau"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/00.gif",
-     "code": 0,
-     "max": -4,
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/03.gif",
+     "code": 3,
+     "max": -2,
      "min": null,
-     "pop": null,
-     "vent": "Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers tôt cet après-midi.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Ensoleillé. Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers tôt cet après-midi. Maximum moins 4. Refroidissement éolien moins 14 ce matin et moins 9 cet après-midi. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Partiellement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/32.gif",
-     "code": 32,
-     "max": null,
-     "min": -10,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Ennuagement ce soir. Vents jusqu'à 15 km/h. Minimum moins 10. Températures à la hausse pour atteindre moins 6 au cours de la nuit. Refroidissement éolien moins 15 ce soir."
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien près de moins 10."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Faible neige",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": null,
+     "min": -9,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Généralement nuageux. Faible neige débutant au cours de la nuit. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien près de moins 14."
     },
     "normales": {
      "max": -6,
      "min": -16
     },
     "alertes": [],
-    "lever": "07:22",
+    "lever": "07:23",
     "coucher": "15:35",
     "emis": "05:00"
    },
@@ -98,39 +98,39 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.35,-64.68",
     "actuel": {
-     "temp": -0.6,
+     "temp": 0.4,
      "conditions": null,
-     "humidite": 77,
-     "vent": "NO 12 km/h",
+     "humidite": 90,
+     "vent": "S 7 km/h",
      "station": "Cap-d'Espoir"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Neige",
-     "icone": "https://weather.gc.ca/weathericons/17.gif",
-     "code": 17,
-     "max": -1,
+     "conditions": "Nuageux",
+     "icone": "https://weather.gc.ca/weathericons/10.gif",
+     "code": 10,
+     "max": 0,
      "min": null,
-     "pop": null,
-     "vent": "Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Neige cessant tôt ce matin. Dégagement par la suite. Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi. Températures stables près de moins 1. Refroidissement éolien moins 8 ce matin. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Ennuagement",
-     "icone": "https://weather.gc.ca/weathericons/34.gif",
-     "code": 34,
-     "max": null,
-     "min": -7,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Dégagé. Ennuagement après minuit. Vents jusqu'à 15 km/h. Minimum moins 7. Refroidissement éolien moins 5 ce soir et moins 12 au cours de la nuit."
+     "texte": "Nuageux. Vents jusqu'à 15 km/h. Maximum zéro. Refroidissement éolien moins 6 ce matin."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Partiellement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/32.gif",
+     "code": 32,
+     "max": null,
+     "min": -6,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Partiellement nuageux. Vents jusqu'à 15 km/h. Minimum moins 6. Refroidissement éolien près de moins 10."
     },
     "normales": {
      "max": -4,
-     "min": -12
+     "min": -13
     },
     "alertes": [],
     "lever": "07:05",
@@ -143,42 +143,42 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.88,-72.23",
     "actuel": {
-     "temp": -10.3,
+     "temp": -4.5,
      "conditions": null,
-     "humidite": 69,
-     "vent": "OSO 4 km/h",
+     "humidite": 88,
+     "vent": "NE 5 km/h",
      "station": "Normandin"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Possibilité d'averses de neige",
-     "icone": "https://weather.gc.ca/weathericons/08.gif",
-     "code": 8,
-     "max": -7,
+     "conditions": "Faible neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": -4,
      "min": null,
-     "pop": 30,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Alternance de soleil et de nuages. 30 pour cent de probabilité d'averses de neige ce matin. Vents jusqu'à 15 km/h. Maximum moins 7. Refroidissement éolien moins 23 ce matin et moins 12 cet après-midi. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
-     "max": null,
-     "min": -8,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Partiellement nuageux. Devenant nuageux ce soir. Vents jusqu'à 15 km/h. Températures stables près de moins 8. Refroidissement éolien près de moins 14."
+     "texte": "Nuageux. Faible neige intermittente débutant tard cet après-midi. Vents jusqu'à 15 km/h. Maximum moins 4. Refroidissement éolien près de moins 10."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": null,
+     "min": -9,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Neige intermittente. Accumulation de 2 à 4 cm. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien moins 9 ce soir et moins 17 au cours de la nuit."
     },
     "normales": {
      "max": -8,
      "min": -18
     },
     "alertes": [],
-    "lever": "07:37",
+    "lever": "07:38",
     "coucher": "15:53",
     "emis": "05:00"
    },
@@ -188,42 +188,42 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=45.88,-72.48",
     "actuel": {
-     "temp": -5.0,
+     "temp": -2.9,
      "conditions": null,
-     "humidite": 73,
-     "vent": "SO 10 km/h",
+     "humidite": 84,
+     "vent": "ESE 7 km/h",
      "station": "Saint-Germain-de-Grantham"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Généralement ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/01.gif",
-     "code": 1,
-     "max": -3,
+     "conditions": "Possibilité d'averses de neige",
+     "icone": "https://weather.gc.ca/weathericons/08.gif",
+     "code": 8,
+     "max": -2,
      "min": null,
-     "pop": null,
+     "pop": 40,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement ensoleillé. Vents jusqu'à 15 km/h. Maximum moins 3. Refroidissement éolien près de moins 9. Indice UV de 1 ou bas."
+     "texte": "Généralement nuageux. 40 pour cent de probabilité d'averses de neige tard cet après-midi. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien près de moins 10. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": null,
-     "min": -7,
+     "min": -3,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Ennuagement ce soir. Vents jusqu'à 15 km/h. Minimum moins 7. Refroidissement éolien près de moins 12."
+     "texte": "Neige intermittente. Accumulation de 2 cm par endroits. Vents jusqu'à 15 km/h. Températures stables près de moins 3. Refroidissement éolien près de moins 8."
     },
     "normales": {
-     "max": -4,
-     "min": -13
+     "max": -5,
+     "min": -14
     },
     "alertes": [],
-    "lever": "07:26",
+    "lever": "07:27",
     "coucher": "16:06",
     "emis": "05:00"
    },
@@ -233,23 +233,23 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=45.49,-75.66",
     "actuel": {
-     "temp": -4.8,
-     "conditions": "Généralement nuageux",
-     "humidite": 86,
-     "vent": "ENE 8 km/h",
+     "temp": -1.5,
+     "conditions": "Neige faible",
+     "humidite": 93,
+     "vent": "E 13 km/h",
      "station": "Aéroport de Gatineau"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/03.gif",
-     "code": 3,
-     "max": 0,
+     "conditions": "Neige intermittente ou pluie",
+     "icone": "https://weather.gc.ca/weathericons/15.gif",
+     "code": 15,
+     "max": 1,
      "min": null,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Maximum zéro. Refroidissement éolien moins 7 ce matin. Indice UV de 1 ou bas."
+     "uv": null,
+     "texte": "Neige intermittente se changeant en averses de pluie ou de neige en mi-journée puis en quelques averses de neige cet après-midi. Accumulation de neige de 2 cm par endroits. Vents jusqu'à 15 km/h. Maximum plus 1. Refroidissement éolien moins 7 ce matin."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
@@ -257,20 +257,20 @@
      "icone": "https://weather.gc.ca/weathericons/16.gif",
      "code": 16,
      "max": null,
-     "min": -3,
-     "pop": 60,
-     "vent": "Vents jusqu'à 15 km/h.",
+     "min": -6,
+     "pop": 40,
+     "vent": "Vents du nord-ouest de 20 km/h devenant légers vers minuit.",
      "uv": null,
-     "texte": "Nuageux. 60 pour cent de probabilité d'averses de neige au cours de la nuit. Vents jusqu'à 15 km/h. Minimum moins 3. Refroidissement éolien près de moins 7."
+     "texte": "Nuageux. 40 pour cent de probabilité d'averses de neige tôt ce soir. Vents du nord-ouest de 20 km/h devenant légers vers minuit. Minimum moins 6. Refroidissement éolien près de moins 10."
     },
     "normales": {
      "max": -4,
      "min": -13
     },
     "alertes": [],
-    "lever": "07:37",
-    "coucher": "16:20",
-    "emis": "11:00"
+    "lever": "07:38",
+    "coucher": "16:21",
+    "emis": "05:00"
    },
    {
     "id": "qc-47",
@@ -278,39 +278,39 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.55,-75.5",
     "actuel": {
-     "temp": -5.8,
+     "temp": -1.5,
      "conditions": null,
-     "humidite": 90,
-     "vent": "SSE 4 km/h",
+     "humidite": 97,
+     "vent": "SSE 7 km/h",
      "station": "Aéroport de Maniwaki"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/03.gif",
-     "code": 3,
-     "max": -2,
+     "conditions": "Neige",
+     "icone": "https://weather.gc.ca/weathericons/17.gif",
+     "code": 17,
+     "max": 0,
      "min": null,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Alternance de soleil et de nuages. Devenant nuageux ce matin. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien moins 17 ce matin et moins 6 cet après-midi. Indice UV de 1 ou bas."
+     "uv": null,
+     "texte": "Neige. Accumulation de 5 cm. Vents jusqu'à 15 km/h. Maximum zéro. Refroidissement éolien moins 9 ce matin."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Possibilité d'averses de neige",
-     "icone": "https://weather.gc.ca/weathericons/16.gif",
-     "code": 16,
+     "conditions": "Neige",
+     "icone": "https://weather.gc.ca/weathericons/17.gif",
+     "code": 17,
      "max": null,
-     "min": -3,
-     "pop": 40,
+     "min": -9,
+     "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Nuageux avec 40 pour cent de probabilité d'averses de neige. Vents jusqu'à 15 km/h. Minimum moins 3. Refroidissement éolien près de moins 8."
+     "texte": "Neige cessant après minuit. Généralement nuageux par la suite. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien moins 5 ce soir et moins 13 au cours de la nuit."
     },
     "normales": {
-     "max": -5,
-     "min": -16
+     "max": -6,
+     "min": -17
     },
     "alertes": [],
     "lever": "07:41",
@@ -323,39 +323,39 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=45.51,-73.55",
     "actuel": {
-     "temp": -3.6,
-     "conditions": "Généralement ensoleillé",
-     "humidite": 73,
-     "vent": "NO 11 km/h",
+     "temp": -0.3,
+     "conditions": "Généralement nuageux",
+     "humidite": 76,
+     "vent": "ESE 9 km/h",
      "station": "Aéroport int. Montréal-Trudeau"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/00.gif",
-     "code": 0,
+     "conditions": "Faible neige",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": 0,
      "min": null,
      "pop": null,
-     "vent": "Vents d'ouest de 20 km/h avec rafales à 40 devenant légers tôt ce matin.",
+     "vent": "Vents jusqu'à 15 km/h.",
      "uv": "Indice UV de 1 ou bas.",
-     "texte": "Ensoleillé. Ennuagement tard cet après-midi. Vents d'ouest de 20 km/h avec rafales à 40 devenant légers tôt ce matin. Maximum zéro. Refroidissement éolien moins 14 ce matin. Indice UV de 1 ou bas."
+     "texte": "Nuageux. Faible neige débutant cet après-midi. Vents jusqu'à 15 km/h. Maximum zéro. Refroidissement éolien moins 7 ce matin. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
+     "conditions": "Faible neige",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": null,
-     "min": -4,
+     "min": -3,
      "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
+     "vent": "Vents devenant d'ouest à 20 km/h avec rafales à 40 ce soir.",
      "uv": null,
-     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Minimum moins 4. Refroidissement éolien près de moins 9."
+     "texte": "Faible neige cessant vers minuit. Généralement nuageux par la suite. Vents devenant d'ouest à 20 km/h avec rafales à 40 ce soir. Minimum moins 3. Refroidissement éolien moins 9 au cours de la nuit."
     },
     "normales": {
      "max": -3,
-     "min": -11
+     "min": -12
     },
     "alertes": [],
     "lever": "07:29",
@@ -368,113 +368,23 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.81,-71.21",
     "actuel": {
-     "temp": -5.5,
-     "conditions": "Partiellement nuageux",
-     "humidite": 71,
-     "vent": "OSO 24 km/h",
+     "temp": -4.8,
+     "conditions": "Généralement nuageux",
+     "humidite": 82,
+     "vent": "ENE 3 km/h",
      "station": "Aéroport int. Lesage de Québec"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Généralement ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/01.gif",
-     "code": 1,
-     "max": -4,
-     "min": null,
-     "pop": null,
-     "vent": "Vents du sud-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement ensoleillé. Vents du sud-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi. Maximum moins 4. Refroidissement éolien moins 17 ce matin et moins 9 cet après-midi. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
      "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
-     "max": null,
-     "min": -9,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": null,
-     "texte": "Ennuagement ce soir. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien près de moins 13."
-    },
-    "normales": {
-     "max": -6,
-     "min": -14
-    },
-    "alertes": [],
-    "lever": "07:24",
-    "coucher": "15:57",
-    "emis": "05:00"
-   },
-   {
-    "id": "qc-138",
-    "nom": "Rimouski",
-    "ok": true,
-    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.45,-68.53",
-    "actuel": {
-     "temp": -3.9,
-     "conditions": null,
-     "humidite": 64,
-     "vent": "OSO 15 km/h",
-     "station": "Pointe-au-Père"
-    },
-    "jour": {
-     "nom": "Aujourd'hui",
-     "conditions": "Dégagement",
-     "icone": "https://weather.gc.ca/weathericons/05.gif",
-     "code": 5,
-     "max": -4,
-     "min": null,
-     "pop": null,
-     "vent": "Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Dégagement tôt ce matin. Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers cet après-midi. Maximum moins 4. Refroidissement éolien près de moins 13. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Ennuagement",
-     "icone": "https://weather.gc.ca/weathericons/34.gif",
-     "code": 34,
-     "max": null,
-     "min": -9,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": null,
-     "texte": "Ennuagement. Vents jusqu'à 15 km/h. Minimum moins 9. Refroidissement éolien près de moins 16."
-    },
-    "normales": {
-     "max": -5,
-     "min": -12
-    },
-    "alertes": [],
-    "lever": "07:20",
-    "coucher": "15:40",
-    "emis": "05:00"
-   },
-   {
-    "id": "qc-148",
-    "nom": "Rouyn-Noranda",
-    "ok": true,
-    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.24,-79.02",
-    "actuel": {
-     "temp": -4.4,
-     "conditions": "Généralement nuageux",
-     "humidite": 83,
-     "vent": "S 12 km/h",
-     "station": "Aéroport de Rouyn"
-    },
-    "jour": {
-     "nom": "Aujourd'hui",
-     "conditions": "Faible neige",
-     "icone": "https://weather.gc.ca/weathericons/16.gif",
-     "code": 16,
+     "icone": "https://weather.gc.ca/weathericons/03.gif",
+     "code": 3,
      "max": -2,
      "min": null,
      "pop": null,
-     "vent": "Vents devenant du sud à 20 km/h avec rafales à 40 en mi-journée.",
-     "uv": null,
-     "texte": "Généralement nuageux. Faible neige débutant tard cet après-midi. Vents devenant du sud à 20 km/h avec rafales à 40 en mi-journée. Maximum moins 2. Refroidissement éolien moins 20 ce matin et moins 7 cet après-midi."
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": "Indice UV de 1 ou bas.",
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien moins 11 ce matin et moins 6 cet après-midi. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
@@ -486,10 +396,100 @@
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Neige. Accumulation de 5 cm par endroits. Vents jusqu'à 15 km/h. Minimum moins 4. Refroidissement éolien près de moins 9."
+     "texte": "Neige. Accumulation de 2 à 4 cm. Vents jusqu'à 15 km/h. Minimum moins 4. Refroidissement éolien près de moins 8."
     },
     "normales": {
-     "max": -8,
+     "max": -6,
+     "min": -14
+    },
+    "alertes": [],
+    "lever": "07:25",
+    "coucher": "15:58",
+    "emis": "05:00"
+   },
+   {
+    "id": "qc-138",
+    "nom": "Rimouski",
+    "ok": true,
+    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.45,-68.53",
+    "actuel": {
+     "temp": -3.5,
+     "conditions": null,
+     "humidite": 84,
+     "vent": "SSO 7 km/h",
+     "station": "Pointe-au-Père"
+    },
+    "jour": {
+     "nom": "Aujourd'hui",
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/03.gif",
+     "code": 3,
+     "max": -4,
+     "min": null,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Maximum moins 4. Refroidissement éolien moins 15 ce matin et moins 9 cet après-midi."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Possibilité d'averses de neige",
+     "icone": "https://weather.gc.ca/weathericons/38.gif",
+     "code": 38,
+     "max": null,
+     "min": -7,
+     "pop": 40,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Généralement nuageux. 40 pour cent de probabilité d'averses de neige en fin de nuit. Vents jusqu'à 15 km/h. Minimum moins 7. Refroidissement éolien près de moins 12."
+    },
+    "normales": {
+     "max": -6,
+     "min": -12
+    },
+    "alertes": [],
+    "lever": "07:21",
+    "coucher": "15:40",
+    "emis": "05:00"
+   },
+   {
+    "id": "qc-148",
+    "nom": "Rouyn-Noranda",
+    "ok": true,
+    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.24,-79.02",
+    "actuel": {
+     "temp": -6.4,
+     "conditions": "Neige faible",
+     "humidite": 87,
+     "vent": "N 17 km/h (rafales 29)",
+     "station": "Aéroport de Rouyn"
+    },
+    "jour": {
+     "nom": "Aujourd'hui",
+     "conditions": "Neige",
+     "icone": "https://weather.gc.ca/weathericons/17.gif",
+     "code": 17,
+     "max": -5,
+     "min": null,
+     "pop": null,
+     "vent": "Vents devenant du nord-ouest à 20 km/h avec rafales à 40 tôt ce matin.",
+     "uv": null,
+     "texte": "Neige. Accumulation de 2 à 4 cm par endroits. Vents devenant du nord-ouest à 20 km/h avec rafales à 40 tôt ce matin. Températures stables près de moins 5. Refroidissement éolien moins 8 ce matin et moins 14 cet après-midi."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/33.gif",
+     "code": 33,
+     "max": null,
+     "min": -14,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Minimum moins 14. Refroidissement éolien moins 14 ce soir et moins 19 au cours de la nuit."
+    },
+    "normales": {
+     "max": -9,
      "min": -19
     },
     "alertes": [],
@@ -503,39 +503,39 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.43,-71.06",
     "actuel": {
-     "temp": -8.8,
+     "temp": -4.7,
      "conditions": null,
-     "humidite": 79,
-     "vent": "NNO 6 km/h",
+     "humidite": 85,
+     "vent": "ESE 5 km/h",
      "station": "Jonquière"
     },
     "jour": {
      "nom": "Aujourd'hui",
      "conditions": "Possibilité d'averses de neige",
-     "icone": "https://weather.gc.ca/weathericons/08.gif",
-     "code": 8,
-     "max": -6,
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": -5,
      "min": null,
-     "pop": 40,
-     "vent": "Vents d'ouest de 20 km/h avec rafales à 40 devenant légers ce matin.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement nuageux avec 40 pour cent de probabilité d'averses de neige ce matin. Dégagement en mi-journée. Vents d'ouest de 20 km/h avec rafales à 40 devenant légers ce matin. Maximum moins 6. Refroidissement éolien moins 19 ce matin et moins 12 cet après-midi. Indice UV de 1 ou bas."
+     "pop": 60,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Nuageux. 60 pour cent de probabilité d'averses de neige tôt ce matin. Vents jusqu'à 15 km/h. Maximum moins 5. Refroidissement éolien près de moins 12."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": null,
-     "min": -11,
+     "min": -6,
      "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
+     "vent": "Vents devenant d'ouest à 20 km/h vers minuit.",
      "uv": null,
-     "texte": "Ennuagement ce soir. Vents jusqu'à 15 km/h. Minimum moins 11. Refroidissement éolien près de moins 14."
+     "texte": "Nuageux. Neige intermittente débutant ce soir. Accumulation de 2 à 4 cm par endroits. Vents devenant d'ouest à 20 km/h vers minuit. Minimum moins 6. Refroidissement éolien près de moins 13."
     },
     "normales": {
      "max": -8,
-     "min": -17
+     "min": -18
     },
     "alertes": [],
     "lever": "07:31",
@@ -548,35 +548,35 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.12,-70.67",
     "actuel": {
-     "temp": -5.4,
+     "temp": -6.4,
      "conditions": null,
-     "humidite": 76,
-     "vent": "SO 3 km/h",
+     "humidite": 90,
+     "vent": "E 2 km/h",
      "station": "Beauceville"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Alternance de soleil et de nuages",
-     "icone": "https://weather.gc.ca/weathericons/02.gif",
-     "code": 2,
-     "max": -4,
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/03.gif",
+     "code": 3,
+     "max": -2,
      "min": null,
      "pop": null,
-     "vent": "Vents d'ouest de 20 km/h avec rafales à 40 devenant légers en mi-journée.",
+     "vent": "Vents jusqu'à 15 km/h.",
      "uv": "Indice UV de 1 ou bas.",
-     "texte": "Dégagement. Vents d'ouest de 20 km/h avec rafales à 40 devenant légers en mi-journée. Maximum moins 4. Refroidissement éolien moins 17 ce matin et moins 9 cet après-midi. Indice UV de 1 ou bas."
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien moins 16 ce matin et moins 6 cet après-midi. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
+     "conditions": "Neige",
+     "icone": "https://weather.gc.ca/weathericons/17.gif",
+     "code": 17,
      "max": null,
-     "min": -11,
+     "min": -4,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Ennuagement tôt ce soir. Vents jusqu'à 15 km/h. Minimum moins 11. Refroidissement éolien moins 10 ce soir et moins 16 au cours de la nuit."
+     "texte": "Nuageux. Neige débutant tôt ce soir. Accumulation de 2 cm par endroits. Vents jusqu'à 15 km/h. Minimum moins 4. Refroidissement éolien moins 8 ce soir."
     },
     "normales": {
      "max": -4,
@@ -593,43 +593,43 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=50.21,-66.39",
     "actuel": {
-     "temp": -7.5,
-     "conditions": "Généralement ensoleillé",
-     "humidite": 59,
-     "vent": "N calme km/h",
+     "temp": -5.0,
+     "conditions": "Généralement nuageux",
+     "humidite": 87,
+     "vent": "NO 5 km/h",
      "station": "Aéroport de Sept-Îles"
     },
     "jour": {
      "nom": "Aujourd'hui",
-     "conditions": "Ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/00.gif",
-     "code": 0,
+     "conditions": "Possibilité d'averses de neige",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": -4,
      "min": null,
-     "pop": null,
-     "vent": "Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers tôt cet après-midi.",
+     "pop": 40,
+     "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Ensoleillé. Vents du nord-ouest de 20 km/h avec rafales à 40 devenant légers tôt cet après-midi. Maximum moins 4. Refroidissement éolien moins 14 ce matin et moins 9 cet après-midi."
+     "texte": "Nuageux. 40 pour cent de probabilité d'averses de neige ce matin. Vents jusqu'à 15 km/h. Maximum moins 4. Refroidissement éolien près de moins 11."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Ennuagement",
-     "icone": "https://weather.gc.ca/weathericons/34.gif",
-     "code": 34,
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/33.gif",
+     "code": 33,
      "max": null,
-     "min": -13,
+     "min": -14,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Ennuagement. Vents jusqu'à 15 km/h. Minimum moins 13. Refroidissement éolien moins 14 ce soir et moins 19 au cours de la nuit."
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Minimum moins 14. Refroidissement éolien moins 10 ce soir et moins 20 au cours de la nuit."
     },
     "normales": {
      "max": -7,
      "min": -17
     },
     "alertes": [],
-    "lever": "07:20",
-    "coucher": "15:23",
+    "lever": "07:21",
+    "coucher": "15:24",
     "emis": "05:00"
    },
    {
@@ -638,10 +638,10 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=45.4,-71.89",
     "actuel": {
-     "temp": -5.5,
-     "conditions": "Nuageux",
-     "humidite": 80,
-     "vent": "OSO 13 km/h",
+     "temp": -7.3,
+     "conditions": "Généralement ensoleillé",
+     "humidite": 91,
+     "vent": "SSE 4 km/h",
      "station": "Aéroport de Sherbrooke"
     },
     "jour": {
@@ -649,24 +649,24 @@
      "conditions": "Possibilité d'averses de neige",
      "icone": "https://weather.gc.ca/weathericons/08.gif",
      "code": 8,
-     "max": -3,
+     "max": 0,
      "min": null,
      "pop": 40,
-     "vent": "Vents d'ouest de 20 km/h avec rafales à 40 devenant légers en mi-journée.",
+     "vent": "Vents jusqu'à 15 km/h.",
      "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement nuageux. 40 pour cent de probabilité d'averses de neige ce matin. Vents d'ouest de 20 km/h avec rafales à 40 devenant légers en mi-journée. Maximum moins 3. Refroidissement éolien moins 15 ce matin et moins 8 cet après-midi. Indice UV de 1 ou bas."
+     "texte": "Généralement nuageux. 40 pour cent de probabilité d'averses de neige tard cet après-midi. Vents jusqu'à 15 km/h. Maximum zéro. Refroidissement éolien moins 15 ce matin. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
      "max": null,
-     "min": -11,
+     "min": -4,
      "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
+     "vent": "Vents devenant du sud-ouest à 20 km/h avec rafales à 40 vers minuit.",
      "uv": null,
-     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Minimum moins 11. Refroidissement éolien moins 8 ce soir et moins 16 au cours de la nuit."
+     "texte": "Neige intermittente. Accumulation de 2 cm par endroits. Vents devenant du sud-ouest à 20 km/h avec rafales à 40 vers minuit. Minimum moins 4. Refroidissement éolien près de moins 9."
     },
     "normales": {
      "max": -4,
@@ -683,101 +683,11 @@
     "ok": true,
     "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.34,-72.54",
     "actuel": {
-     "temp": -4.9,
-     "conditions": "Ensoleillé",
-     "humidite": 66,
-     "vent": "SSO 4 km/h",
+     "temp": -4.2,
+     "conditions": "Généralement ensoleillé",
+     "humidite": 95,
+     "vent": "NE 8 km/h",
      "station": "Aéroport de Trois-Rivières"
-    },
-    "jour": {
-     "nom": "Aujourd'hui",
-     "conditions": "Généralement ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/01.gif",
-     "code": 1,
-     "max": -3,
-     "min": null,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement ensoleillé. Vents jusqu'à 15 km/h. Maximum moins 3. Refroidissement éolien près de moins 9. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
-     "max": null,
-     "min": -5,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": null,
-     "texte": "Ennuagement tôt ce soir. Vents jusqu'à 15 km/h. Minimum moins 5. Refroidissement éolien près de moins 9."
-    },
-    "normales": {
-     "max": -5,
-     "min": -14
-    },
-    "alertes": [],
-    "lever": "07:28",
-    "coucher": "16:05",
-    "emis": "05:00"
-   },
-   {
-    "id": "qc-157",
-    "nom": "Victoriaville",
-    "ok": true,
-    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.06,-71.96",
-    "actuel": {
-     "temp": -5.6,
-     "conditions": null,
-     "humidite": 66,
-     "vent": "O 5 km/h",
-     "station": "Lemieux"
-    },
-    "jour": {
-     "nom": "Aujourd'hui",
-     "conditions": "Généralement ensoleillé",
-     "icone": "https://weather.gc.ca/weathericons/01.gif",
-     "code": 1,
-     "max": -3,
-     "min": null,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": "Indice UV de 1 ou bas.",
-     "texte": "Généralement ensoleillé. Vents jusqu'à 15 km/h. Maximum moins 3. Refroidissement éolien près de moins 9. Indice UV de 1 ou bas."
-    },
-    "nuit": {
-     "nom": "Ce soir et cette nuit",
-     "conditions": "Généralement nuageux",
-     "icone": "https://weather.gc.ca/weathericons/33.gif",
-     "code": 33,
-     "max": null,
-     "min": -7,
-     "pop": null,
-     "vent": "Vents jusqu'à 15 km/h.",
-     "uv": null,
-     "texte": "Ennuagement ce soir. Vents jusqu'à 15 km/h. Minimum moins 7. Refroidissement éolien près de moins 12."
-    },
-    "normales": {
-     "max": -4,
-     "min": -13
-    },
-    "alertes": [],
-    "lever": "07:24",
-    "coucher": "16:03",
-    "emis": "05:00"
-   },
-   {
-    "id": "qc-149",
-    "nom": "Val-d'Or",
-    "ok": true,
-    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.1,-77.79",
-    "actuel": {
-     "temp": -7.8,
-     "conditions": "Généralement nuageux",
-     "humidite": 89,
-     "vent": "S 13 km/h",
-     "station": "Aéroport régional de Val-d'Or"
     },
     "jour": {
      "nom": "Aujourd'hui",
@@ -787,9 +697,9 @@
      "max": -2,
      "min": null,
      "pop": null,
-     "vent": "Vents devenant du sud à 20 km/h avec rafales à 40 en mi-journée.",
-     "uv": null,
-     "texte": "Généralement nuageux. Faible neige débutant tard cet après-midi. Vents devenant du sud à 20 km/h avec rafales à 40 en mi-journée. Maximum moins 2. Refroidissement éolien moins 20 ce matin et moins 7 cet après-midi."
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": "Indice UV de 1 ou bas.",
+     "texte": "Nuageux. Faible neige débutant cet après-midi. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien près de moins 10. Indice UV de 1 ou bas."
     },
     "nuit": {
      "nom": "Ce soir et cette nuit",
@@ -797,19 +707,109 @@
      "icone": "https://weather.gc.ca/weathericons/17.gif",
      "code": 17,
      "max": null,
-     "min": -4,
+     "min": -3,
      "pop": null,
      "vent": "Vents jusqu'à 15 km/h.",
      "uv": null,
-     "texte": "Neige. Accumulation de 5 cm par endroits. Vents jusqu'à 15 km/h. Minimum moins 4. Refroidissement éolien près de moins 9."
+     "texte": "Neige. Accumulation de 2 cm par endroits. Vents jusqu'à 15 km/h. Températures stables près de moins 3. Refroidissement éolien près de moins 7."
     },
     "normales": {
-     "max": -8,
+     "max": -5,
+     "min": -14
+    },
+    "alertes": [],
+    "lever": "07:29",
+    "coucher": "16:05",
+    "emis": "05:00"
+   },
+   {
+    "id": "qc-157",
+    "nom": "Victoriaville",
+    "ok": true,
+    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=46.06,-71.96",
+    "actuel": {
+     "temp": -3.8,
+     "conditions": null,
+     "humidite": 85,
+     "vent": "SE 3 km/h",
+     "station": "Lemieux"
+    },
+    "jour": {
+     "nom": "Aujourd'hui",
+     "conditions": "Possibilité d'averses de neige",
+     "icone": "https://weather.gc.ca/weathericons/08.gif",
+     "code": 8,
+     "max": -2,
+     "min": null,
+     "pop": 40,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": "Indice UV de 1 ou bas.",
+     "texte": "Généralement nuageux. 40 pour cent de probabilité d'averses de neige tard cet après-midi. Vents jusqu'à 15 km/h. Maximum moins 2. Refroidissement éolien près de moins 10. Indice UV de 1 ou bas."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Neige intermittente",
+     "icone": "https://weather.gc.ca/weathericons/16.gif",
+     "code": 16,
+     "max": null,
+     "min": -3,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Neige intermittente. Accumulation de 2 cm par endroits. Vents jusqu'à 15 km/h. Températures stables près de moins 3. Refroidissement éolien près de moins 8."
+    },
+    "normales": {
+     "max": -5,
+     "min": -14
+    },
+    "alertes": [],
+    "lever": "07:25",
+    "coucher": "16:04",
+    "emis": "05:00"
+   },
+   {
+    "id": "qc-149",
+    "nom": "Val-d'Or",
+    "ok": true,
+    "lien": "https://meteo.gc.ca/fr/location/index.html?coords=48.1,-77.79",
+    "actuel": {
+     "temp": -4.8,
+     "conditions": "Neige faible",
+     "humidite": 91,
+     "vent": "N 30 km/h",
+     "station": "Aéroport régional de Val-d'Or"
+    },
+    "jour": {
+     "nom": "Aujourd'hui",
+     "conditions": "Neige",
+     "icone": "https://weather.gc.ca/weathericons/17.gif",
+     "code": 17,
+     "max": -5,
+     "min": null,
+     "pop": null,
+     "vent": "Vents devenant du nord-ouest à 20 km/h avec rafales à 40 tôt ce matin.",
+     "uv": null,
+     "texte": "Neige. Accumulation de 2 à 4 cm par endroits. Vents devenant du nord-ouest à 20 km/h avec rafales à 40 tôt ce matin. Températures stables près de moins 5. Refroidissement éolien moins 8 ce matin et moins 14 cet après-midi."
+    },
+    "nuit": {
+     "nom": "Ce soir et cette nuit",
+     "conditions": "Généralement nuageux",
+     "icone": "https://weather.gc.ca/weathericons/33.gif",
+     "code": 33,
+     "max": null,
+     "min": -14,
+     "pop": null,
+     "vent": "Vents jusqu'à 15 km/h.",
+     "uv": null,
+     "texte": "Généralement nuageux. Vents jusqu'à 15 km/h. Minimum moins 14. Refroidissement éolien moins 14 ce soir et moins 19 au cours de la nuit."
+    },
+    "normales": {
+     "max": -9,
      "min": -19
     },
     "alertes": [],
-    "lever": "07:56",
-    "coucher": "16:18",
+    "lever": "07:57",
+    "coucher": "16:19",
     "emis": "05:00"
    }
   ]
